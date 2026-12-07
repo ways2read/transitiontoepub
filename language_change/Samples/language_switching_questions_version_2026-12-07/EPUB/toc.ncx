@@ -7,7 +7,7 @@
     <meta name="dtb:maxPageNumber" content="0" />
   </head>
   <docTitle>
-    <text>Language Switching Samples version 2 December 2026</text>
+    <text>Language Switching Samples version 7 December 2026</text>
   </docTitle>
   <navMap>
     <navPoint id="navPoint-1">
@@ -20,6 +20,12 @@
           <text>Introduction</text>
         </navLabel>
         <content src="text/ch002.xhtml" />
+      </navPoint>
+      <navPoint id="navPoint-about-your-reading">
+        <navLabel>
+          <text>About your reading</text>
+        </navLabel>
+        <content src="text/about-your-reading.xhtml" />
       </navPoint>
       <navPoint id="navPoint-3">
         <navLabel>
@@ -44,6 +50,24 @@
           <text>Example 4: Second language spoken with correct voice</text>
         </navLabel>
         <content src="text/ch006.xhtml" />
+      </navPoint>
+      <navPoint id="navPoint-braille">
+        <navLabel>
+          <text>Braille</text>
+        </navLabel>
+        <content src="text/braille.xhtml" />
+      </navPoint>
+      <navPoint id="navPoint-context-navigation-control">
+        <navLabel>
+          <text>Context, navigation and user control</text>
+        </navLabel>
+        <content src="text/context-navigation-control.xhtml" />
+      </navPoint>
+      <navPoint id="navPoint-closing-question">
+        <navLabel>
+          <text>Closing question</text>
+        </navLabel>
+        <content src="text/closing-question.xhtml" />
       </navPoint>
     </navPoint>
   </navMap>

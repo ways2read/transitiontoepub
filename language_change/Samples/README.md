@@ -2,7 +2,7 @@
 
 Sample EPUB used in focus groups about how assistive technologies (screen readers and read-aloud) handle a change of language.
 
-Each version is provided in two forms:
+Each version is provided in two forms (shown here for 2026-12-02; later versions follow the same pattern):
 
 - `language_switching_questions_version_2026-12-02.epub`: the packaged book, ready to open in a reading system.
 - `language_switching_questions_version_2026-12-02/`: the same book unpacked, so you can browse and read the markup directly on GitHub.
